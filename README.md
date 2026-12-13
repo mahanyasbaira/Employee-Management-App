@@ -61,5 +61,5 @@ The project is a native Android–based Employee Management System built with An
 
 1. **Clone the repo**  
    ```bash
-   git clone https://github.com/mahanyasbaira/employee-management-app-ia.git
-   cd employee-management-app-ia
+   git clone https://github.com/mahanyasbaira/Employee-Management-App.git
+   cd Employee-Management-App
